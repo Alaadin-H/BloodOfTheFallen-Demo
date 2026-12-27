@@ -4,13 +4,20 @@
 
 نسخة تجريبية للكمبيوتر (Windows 64-bit). مش محتاجة Unreal ولا أي برنامج.
 
-## [تنزيل اللعبة (423 ميجا)](https://github.com/Alaadin-H/BloodOfTheFallen-Demo/raw/main/BloodOfTheFallen-Windows.zip)
+## [تنزيل اللعبة (425 ميجا)](https://github.com/Alaadin-H/BloodOfTheFallen-Demo/raw/main/BloodOfTheFallen-Windows.zip)
 
 1. نزّل الملف وفك الضغط كله الأول.
 2. افتح `PLAY.cmd`.
 3. لو طلب ملفات ناقصة، شغّل `Game\Engine\Extras\Redist\en-us\vc_redist.x64.exe`.
 
 اللعبة لسه من غير توقيع رقمي، فممكن Windows يطلع رسالة SmartScreen.
+
+### الجديد في نسخة 28-12-2026
+
+- مواجهة أخيرة لكل بطل: الملكة تواجه جنرال البشر بعد البئر، والجنرال يواجه الملكة قبل الدهب.
+- الأجسام مابقتش تدخل في بعض وقت القتال.
+- شرار وتراب وبرق، وصناديق ودرع بيتكسروا، وسما بسحاب بيتحرك.
+- أصوات أهدى للأورك، وصوت جديد للملكة.
 
 | الزرار | الحركة |
 |---|---|
